@@ -6,7 +6,7 @@ Sally Mondry | Incoming Data Science Consultant at Lotis Blue Consulting in Chic
 [Linkedin](https://www.linkedin.com/in/sallymondry/)
 
 
-2. Featured Work. Your three revised pieces, each written as a short case study (example below).
+Featured Work. Your three revised pieces, each written as a short case study (example below).
 
 ### Add temporary call-center staff for Q4: 1,661 cards expire in six months
 **Client:** Southwest Office Solution **For:** Marcus Reyes · **Decision:** whether to change Southwest's FY2026 account service policy, specifically whether to reduce the cost of serving certain accounts.
