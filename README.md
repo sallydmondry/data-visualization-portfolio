@@ -51,8 +51,13 @@
 
 
 
-## More Work. One line each for your other Tableau pieces, plus your Adobe Express work sample and pitch.
+## More Work
 
+**Southwest Office Solutions - E-Commerce Profitability Analysis** : Where should Southwest Office Solutions focus its single margin recovery plan: which product subcategory is losing the most profit? Dashboard
+
+**Adobe Express Work Sample** : 
+
+**Adobe Express Product Pitch** : 
 
 
 ## Training and Credentials. Your DataCamp Power BI courses and your Adobe trainings and badges, linked to
