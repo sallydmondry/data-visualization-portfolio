@@ -9,40 +9,35 @@
 [Linkedin](https://www.linkedin.com/in/sallymondry/)
 
 
-## Featured Work. Your three revised pieces, each written as a short case study (example below).
+## Featured Work
 
-### Add temporary call-center staff for Q4: 1,661 cards expire in six months
+### Investigate seven accounts with net contributions below −$3,000 before cutting service costs.
 
-**Client:** Southwest Office Solution **For:** Marcus Reyes · **Decision:** whether to change Southwest's FY2026 account service policy, specifically whether to reduce the cost of serving certain accounts.
+**Client:** Southwest Office Solution **For:** Marcus Reyes, VP of Sales · **Decision:** Which accounts to investigate before changing account service costs.
 
 **Recommendation:** Investigate the 7 accounts losing over $3,000 each before cutting service cost.
 
-**Built with:** Tableau (navigation buttons, action titles), Excel
+**Built with:** Tableau (navigation buttons, action titles, annotations), Excel
 
 [[View the interactive dashboard on Tableau Public]](https://public.tableau.com/app/profile/sally.mondry/viz/AdvancinginExcelandTableaupt_2/AppliedChart )
 
 
 
+### Replace 440 non-contactless cards early for $3,520; 1,253 others renew free by March.
 
-## Featured Work. Your three revised pieces, each written as a short case study (example below).
+**Client:** Bear Down Bank **For:** Renee Castillo, Director of Card Operations · **Decision:** Which non-contactless cards to replace early, and how many to include in the batch.
 
-### Add temporary call-center staff for Q4: 1,661 cards expire in six months
+**Recommendation:** Consider the 440 cards expiring April 2027 or later for early replacement at a total cost of $3,520; let the 1,253 cards shown as renewing through March renew automatically.
 
-**Client:** Southwest Office Solution **For:** Marcus Reyes · **Decision:** whether to change Southwest's FY2026 account service policy, specifically whether to reduce the cost of serving certain accounts.
+**Built with:** Tableau (focus color, annotations, navigation buttons), Excel
 
-**Recommendation:** Investigate the 7 accounts losing over $3,000 each before cutting service cost.
-
-**Built with:** Tableau (navigation buttons, action titles), Excel
-
-[[View the interactive dashboard on Tableau Public]](https://public.tableau.com/app/profile/sally.mondry/viz/AdvancinginExcelandTableaupt_2/AppliedChart )
+[View the Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/sally.mondry/viz/CardPortfolioReview-ContactlessReadiness_17965839691290/ExploratoryDash)
 
 
 
 
 
-## Featured Work. Your three revised pieces, each written as a short case study (example below).
-
-### Add temporary call-center staff for Q4: 1,661 cards expire in six months
+### Prioritize Gen Z for the Wildcat Rewards pilot: 26.4% qualify, versus 20.4% bank-wide.
 
 **Client:** Southwest Office Solution **For:** Marcus Reyes · **Decision:** whether to change Southwest's FY2026 account service policy, specifically whether to reduce the cost of serving certain accounts.
 
