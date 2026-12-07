@@ -2,8 +2,8 @@ Sally Mondry Data Visualization Portfolio
 About Me
 
 Sally Mondry | Incoming Data Science Consultant at Lotis Blue Consulting in Chicago, IL | Current Business Analytics Major at the University of Arizona | Graduation: May 2027
- https://public.tableau.com/app/profile/sally.mondry/vizzes
- www.linkedin.com/in/sallymondry 
+[Tableau Public Profile](https://public.tableau.com/app/profile/sally.mondry/vizzes)
+[Linkedin](https://www.linkedin.com/in/sallymondry/)
 
 2. Featured Work. Your three revised pieces, each written as a short case study (example below).
 
