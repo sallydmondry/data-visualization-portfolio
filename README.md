@@ -53,7 +53,7 @@
 
 ## More Work
 
-**Southwest Office Solutions - E-Commerce Profitability Analysis** : Where should Southwest Office Solutions focus its single margin recovery plan: which product subcategory is losing the most profit? Dashboard
+**Southwest Office Solutions - E-Commerce Profitability Analysis** : Where should Southwest Office Solutions focus its single margin recovery plan: which product subcategory is losing the most profit? [Dashboard](https://public.tableau.com/app/profile/sally.mondry/viz/AdvancinginExcelandTableaupt_1/ExploratoryDash)
 
 **Adobe Express Work Sample** :[ View Here](https://github.com/sallydmondry/data-visualization-portfolio/blob/main/adobe/mondry-data-storytelling.pdf)
 
