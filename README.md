@@ -5,6 +5,7 @@ Sally Mondry | Incoming Data Science Consultant at Lotis Blue Consulting in Chic
 [Tableau Public Profile](https://public.tableau.com/app/profile/sally.mondry/vizzes)
 [Linkedin](https://www.linkedin.com/in/sallymondry/)
 
+
 2. Featured Work. Your three revised pieces, each written as a short case study (example below).
 
 ### Add temporary call-center staff for Q4: 1,661 cards expire in six months
