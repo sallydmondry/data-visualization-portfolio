@@ -62,7 +62,7 @@
 
 ## Training and Credentials
 
-**DataCamp Power BI:** Introduction to Power BI, DAX in Power BI, Data Visualization in Power BI. [Power BI story](https://public.tableau.com/app/profile/sally.mondry/viz/PowerBITrainings/PowerBIStory) and [PowerBI folder](https://github.com/sallydmondry/data-visualization-portfolio/tree/main/powerbi)
+**DataCamp Power BI:** Introduction to Power BI, DAX in Power BI, Data Visualization in Power BI. [Power BI Story](https://public.tableau.com/app/profile/sally.mondry/viz/PowerBITrainings/PowerBIStory?publish=yes) and [PowerBI folder](https://github.com/sallydmondry/data-visualization-portfolio/tree/main/powerbi)
 
 **Adobe Trainings and Badges:** [Adobe folder](https://github.com/sallydmondry/data-visualization-portfolio/tree/main/adobe)
 
