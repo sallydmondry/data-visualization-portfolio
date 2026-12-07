@@ -69,7 +69,6 @@
 
 ## How I Use AI
 
-I use AI to brainstorm chart and title options, troubleshoot Tableau steps and calculated fields, and tighten the wording of my write-ups. I don't rely on it for the numbers or the recommendations: I check every figure against my source data, and I make the final call myself. For both Southwest Office Solutions and Bear Down Bank, I also weighed reviewer feedback, such as the ECOA concern about targeting by generation, before deciding what to change.
-
+I use AI to brainstorm chart and title options, troubleshoot Tableau steps and calculated fields, and tighten the wording of my write-ups while maintaining required word count. . I don't rely on it for the numbers or the recommendations: I check every figure against my source data, and I make the final call myself.
 [AI Folder](https://github.com/sallydmondry/data-visualization-portfolio/tree/main/ai)
 
