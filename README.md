@@ -55,9 +55,9 @@
 
 **Southwest Office Solutions - E-Commerce Profitability Analysis** : Where should Southwest Office Solutions focus its single margin recovery plan: which product subcategory is losing the most profit? Dashboard
 
-**Adobe Express Work Sample** : adobe/mondry-data-storytelling.pdf
+**Adobe Express Work Sample** :[ View Here](https://github.com/sallydmondry/data-visualization-portfolio/blob/main/adobe/mondry-data-storytelling.pdf)
 
-**Adobe Express Product Pitch** : 
+**Adobe Express Product Pitch** :[ View Here](https://github.com/sallydmondry/data-visualization-portfolio/blob/main/adobe/mondry-product-pitch.pdf%20.pdf)
 
 
 ## Training and Credentials. Your DataCamp Power BI courses and your Adobe trainings and badges, linked to
