@@ -9,35 +9,49 @@
 [Linkedin](https://www.linkedin.com/in/sallymondry/)
 
 
-Featured Work. Your three revised pieces, each written as a short case study (example below).
+## Featured Work. Your three revised pieces, each written as a short case study (example below).
 
 ### Add temporary call-center staff for Q4: 1,661 cards expire in six months
+
 **Client:** Southwest Office Solution **For:** Marcus Reyes · **Decision:** whether to change Southwest's FY2026 account service policy, specifically whether to reduce the cost of serving certain accounts.
-**Recommendation:** Investigate the 7 accounts losing over $3,000 each before cutting service costs
+
+**Recommendation:** Investigate the 7 accounts losing over $3,000 each before cutting service cost.
+
 **Built with:** Tableau (navigation buttons, action titles), Excel
+
 [[View the interactive dashboard on Tableau Public]](https://public.tableau.com/app/profile/sally.mondry/viz/AdvancinginExcelandTableaupt_2/AppliedChart )
 
 
 
 
-### Add temporary call-center staff for Q4: 1,661 cards expire in six months
-**Client:** Bear Down Bank · **For:** Contact Center Manager · **Decision:** whether to add
-temporary staff for the card-reissue wave
-**Recommendation:** Bring in temporary staff for Q4 2026 and Q1 2027, when 1,661 cards
-expire against a usual 232 to 407 a quarter.
-**Built with:** Tableau (relationships, parameters, navigation buttons), Excel
-[View the interactive dashboard on Tableau Public](paste your Tableau Public link)
-
-
-
+## Featured Work. Your three revised pieces, each written as a short case study (example below).
 
 ### Add temporary call-center staff for Q4: 1,661 cards expire in six months
-**Client:** Bear Down Bank · **For:** Contact Center Manager · **Decision:** whether to add
-temporary staff for the card-reissue wave
-**Recommendation:** Bring in temporary staff for Q4 2026 and Q1 2027, when 1,661 cards
-expire against a usual 232 to 407 a quarter.
-**Built with:** Tableau (relationships, parameters, navigation buttons), Excel
-[View the interactive dashboard on Tableau Public](paste your Tableau Public link)
+
+**Client:** Southwest Office Solution **For:** Marcus Reyes · **Decision:** whether to change Southwest's FY2026 account service policy, specifically whether to reduce the cost of serving certain accounts.
+
+**Recommendation:** Investigate the 7 accounts losing over $3,000 each before cutting service cost.
+
+**Built with:** Tableau (navigation buttons, action titles), Excel
+
+[[View the interactive dashboard on Tableau Public]](https://public.tableau.com/app/profile/sally.mondry/viz/AdvancinginExcelandTableaupt_2/AppliedChart )
+
+
+
+
+
+## Featured Work. Your three revised pieces, each written as a short case study (example below).
+
+### Add temporary call-center staff for Q4: 1,661 cards expire in six months
+
+**Client:** Southwest Office Solution **For:** Marcus Reyes · **Decision:** whether to change Southwest's FY2026 account service policy, specifically whether to reduce the cost of serving certain accounts.
+
+**Recommendation:** Investigate the 7 accounts losing over $3,000 each before cutting service cost.
+
+**Built with:** Tableau (navigation buttons, action titles), Excel
+
+[[View the interactive dashboard on Tableau Public]](https://public.tableau.com/app/profile/sally.mondry/viz/AdvancinginExcelandTableaupt_2/AppliedChart )
+
 
 
 
