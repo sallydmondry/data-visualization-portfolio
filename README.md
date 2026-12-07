@@ -77,16 +77,4 @@ I use AI to brainstorm chart and title options, troubleshoot Tableau steps and c
 
 
 
-
-
-
-
-Portfolio Refinement Edits
-**Southwest Office Solutions - Account Portfolio Overview**
-https://public.tableau.com/app/profile/sally.mondry/viz/AdvancinginExcelandTableaupt_2/AppliedChart 
-
-**Bear Down Bank Contactless Readiness**
-https://public.tableau.com/app/profile/sally.mondry/viz/CardPortfolioReview-ContactlessReadiness_17965839691290/ExploratoryDash?publish=yes 
-
-**Bear Down Wildcat Reward Card Pre-Approval**
-https://public.tableau.com/app/profile/sally.mondry/viz/CardGrowthAnalysisWildcatRewardsOffer_17930744031510/ExploratoryDashboard?publish=yes 
+oratoryDashboard?publish=yes 
