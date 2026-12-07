@@ -56,18 +56,21 @@
 
 
 
-3. More Work. One line each for your other Tableau pieces, plus your Adobe Express work sample and pitch.
+## More Work. One line each for your other Tableau pieces, plus your Adobe Express work sample and pitch.
 
 
 
-
-4. Training and Credentials. Your DataCamp Power BI courses and your Adobe trainings and badges, linked to
+## Training and Credentials. Your DataCamp Power BI courses and your Adobe trainings and badges, linked to
 their folders.
 
+DataCamp Power BI: Introduction to Power BI, DAX in Power BI, Data Visualization in Power BI. Power BI story
+
+Adobe Trainings and Badges: Adobe folder
 
 
- How I Use AI. Two or three sentences on how you use AI in your analysis and where you don’t rely on it,
+## How I Use AI. Two or three sentences on how you use AI in your analysis and where you don’t rely on it,
 linked to your ai folder.
+
 
 
 
