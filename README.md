@@ -1,5 +1,13 @@
-# bnan430-portfolio
-Portfolio of projects from Data Visualization course. This will include the completion of assignments in Excel, Tableau, PowerBi through DataCamp, Adobe Express, and various AI tools.
+**1. About Me. Your name, the role you’re aiming for, a two- or three-sentence bio, and links to Tableau Public
+and LinkedIn.
+2. Featured Work. Your three revised pieces, each written as a short case study (example below).
+3. More Work. One line each for your other Tableau pieces, plus your Adobe Express work sample and pitch.
+4. Training and Credentials. Your DataCamp Power BI courses and your Adobe trainings and badges, linked to
+their folders.
+5. How I Use AI. Two or three sentences on how you use AI in your analysis and where you don’t rely on it,
+linked to your ai folder.
+6. Course Log (optional).**
+
 
 Initial E-Commerce Profitability Analysis, Develop a basic profitability set of dashboards and explain your design,  [a link to your published Tableau workbook](https://public.tableau.com/views/AdvancinginExcelandTableaupt_1/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link), 
 If I were doing this project again, I would have started the analysis much earlier so I could fully understand the dataset and find more unique analyses for the profitability question.
@@ -53,5 +61,20 @@ PDF Deck Link: https://github.com/sallydmondry/bnan430-portfolio/blob/main/adobe
 Toughest objection: "Why hire an outside firm for just 440 cards?" Slide 7 answers it: the 440 is a September 30, 2026 snapshot, and counts and costs shift as cards near expiration. The checkpoint refreshes the count and cost before Stage 2, so each decision rests on current data instead of an old list.
 AI use: Slide 8 saguaro cactus illustration generated with Adobe Firefly in Adobe Express (VERSION SHOWN IN EXPRESS), Nov 8, 2026
 
+
+
 Training completed: November 8, 2026
 
+
+
+
+
+Portfolio Refinement Edits
+**Southwest Office Solutions - Account Portfolio Overview**
+https://public.tableau.com/app/profile/sally.mondry/viz/AdvancinginExcelandTableaupt_2/AppliedChart 
+
+**Bear Down Bank Contactless Readiness**
+https://public.tableau.com/app/profile/sally.mondry/viz/CardPortfolioReview-ContactlessReadiness_17965839691290/ExploratoryDash?publish=yes 
+
+**Bear Down Wildcat Reward Card Pre-Approval**
+https://public.tableau.com/app/profile/sally.mondry/viz/CardGrowthAnalysisWildcatRewardsOffer_17930744031510/ExploratoryDashboard?publish=yes 
