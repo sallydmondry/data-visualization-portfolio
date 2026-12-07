@@ -19,7 +19,7 @@
 
 **Built with:** Tableau (navigation buttons, action titles, annotations), Excel
 
-[[View the interactive dashboard on Tableau Public]](https://public.tableau.com/app/profile/sally.mondry/viz/AdvancinginExcelandTableaupt_2/AppliedChart )
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/sally.mondry/viz/AdvancinginExcelandTableaupt_2/AppliedChart )
 
 
 
