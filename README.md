@@ -62,13 +62,16 @@
 
 ## Training and Credentials
 
-**DataCamp Power BI:** Introduction to Power BI, DAX in Power BI, Data Visualization in Power BI. [Power BI story](https://public.tableau.com/app/profile/sally.mondry/viz/PowerBITrainings/PowerBIStory) [PowerBI folder](https://github.com/sallydmondry/data-visualization-portfolio/tree/main/powerbi)
+**DataCamp Power BI:** Introduction to Power BI, DAX in Power BI, Data Visualization in Power BI. [Power BI story](https://public.tableau.com/app/profile/sally.mondry/viz/PowerBITrainings/PowerBIStory) and [PowerBI folder](https://github.com/sallydmondry/data-visualization-portfolio/tree/main/powerbi)
 
 **Adobe Trainings and Badges:** [Adobe folder](https://github.com/sallydmondry/data-visualization-portfolio/tree/main/adobe)
 
 
-## How I Use AI. Two or three sentences on how you use AI in your analysis and where you don’t rely on it,
-linked to your ai folder.
+## How I Use AI
+
+I use AI to brainstorm chart and title options, troubleshoot Tableau steps and calculated fields, and tighten the wording of my write-ups. I don't rely on it for the numbers or the recommendations: I check every figure against my source data, and I make the final call myself. For both Southwest Office Solutions and Bear Down Bank, I also weighed reviewer feedback, such as the ECOA concern about targeting by generation, before deciding what to change.
+
+[AI Folder](https://github.com/sallydmondry/data-visualization-portfolio/tree/main/ai)
 
 
 
