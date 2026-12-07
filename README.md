@@ -39,13 +39,13 @@
 
 ### Prioritize Gen Z for the Wildcat Rewards pilot: 26.4% qualify, versus 20.4% bank-wide.
 
-**Client:** Southwest Office Solution **For:** Marcus Reyes · **Decision:** whether to change Southwest's FY2026 account service policy, specifically whether to reduce the cost of serving certain accounts.
+**Client:** Bear Down Bank **For:** Jordan Ellis, VP of Card Growth· **Decision:** Which customer group should receive the Wildcat Rewards pilot mailing before the January launch.
 
-**Recommendation:** Investigate the 7 accounts losing over $3,000 each before cutting service cost.
+**Recommendation:** Consider Gen Z for the pilot: it has the highest eligibility share shown, at 26.4% (128 customers). Eligibility is based on the criteria shown in the dashboard: FICO 670+, no Bear Down credit card, and debt below 2× yearly income.
 
-**Built with:** Tableau (navigation buttons, action titles), Excel
+**Built with:** Tableau (parameters, navigation buttons, focus color), Excel
 
-[[View the interactive dashboard on Tableau Public]](https://public.tableau.com/app/profile/sally.mondry/viz/AdvancinginExcelandTableaupt_2/AppliedChart )
+[View the Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/sally.mondry/viz/CardGrowthAnalysisWildcatRewardsOffer_17930744031510/ExploratoryDashboard)
 
 
 
