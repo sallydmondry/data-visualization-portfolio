@@ -73,8 +73,3 @@ I use AI to brainstorm chart and title options, troubleshoot Tableau steps and c
 
 [AI Folder](https://github.com/sallydmondry/data-visualization-portfolio/tree/main/ai)
 
-
-
-
-
-oratoryDashboard?publish=yes 
