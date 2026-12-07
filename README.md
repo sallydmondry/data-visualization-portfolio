@@ -55,7 +55,7 @@
 
 **Southwest Office Solutions - E-Commerce Profitability Analysis** : Where should Southwest Office Solutions focus its single margin recovery plan: which product subcategory is losing the most profit? Dashboard
 
-**Adobe Express Work Sample** : 
+**Adobe Express Work Sample** : adobe/mondry-data-storytelling.pdf
 
 **Adobe Express Product Pitch** : 
 
