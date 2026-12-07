@@ -60,12 +60,11 @@
 **Adobe Express Product Pitch** :[ View Here](https://github.com/sallydmondry/data-visualization-portfolio/blob/main/adobe/mondry-product-pitch.pdf%20.pdf)
 
 
-## Training and Credentials. Your DataCamp Power BI courses and your Adobe trainings and badges, linked to
-their folders.
+## Training and Credentials
 
-DataCamp Power BI: Introduction to Power BI, DAX in Power BI, Data Visualization in Power BI. Power BI story
+**DataCamp Power BI:** Introduction to Power BI, DAX in Power BI, Data Visualization in Power BI. [Power BI story](https://public.tableau.com/app/profile/sally.mondry/viz/PowerBITrainings/PowerBIStory) [PowerBI folder](https://github.com/sallydmondry/data-visualization-portfolio/tree/main/powerbi)
 
-Adobe Trainings and Badges: Adobe folder
+**Adobe Trainings and Badges:** [Adobe folder](https://github.com/sallydmondry/data-visualization-portfolio/tree/main/adobe)
 
 
 ## How I Use AI. Two or three sentences on how you use AI in your analysis and where you don’t rely on it,
